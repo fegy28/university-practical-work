@@ -1,0 +1,351 @@
+<mxfile host="Electron" pages="4">
+  <diagram name="Страница-1" id="1HpuOJRcFnNXD0esKu2F">
+    <mxGraphModel dx="1525" dy="2457" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="V86J1LAfYMHxzr4K80kt-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="UC-1&lt;div&gt;Просмотр каталога музыкальных записей&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="250" y="-150" as="geometry" />
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-16" edge="1" parent="1" style="edgeStyle=entityRelationEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;endArrow=none;endFill=0;" target="V86J1LAfYMHxzr4K80kt-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="145" y="190" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-17" edge="1" parent="1" style="edgeStyle=entityRelationEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;endArrow=none;endFill=0;" target="V86J1LAfYMHxzr4K80kt-11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="220" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-18" edge="1" parent="1" source="V86J1LAfYMHxzr4K80kt-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;endArrow=none;endFill=0;" target="V86J1LAfYMHxzr4K80kt-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="205" y="230" />
+              <mxPoint x="205" y="170" />
+              <mxPoint x="250" y="170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-20" edge="1" parent="1" source="V86J1LAfYMHxzr4K80kt-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;endArrow=none;endFill=0;" target="V86J1LAfYMHxzr4K80kt-10">
+          <mxGeometry relative="1" x="0.1333" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="250" />
+              <mxPoint x="220" y="190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Пользователь сайта" vertex="1">
+          <mxGeometry height="60" width="30" x="130" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-21" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;endArrow=none;endFill=0;" target="V86J1LAfYMHxzr4K80kt-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="145" y="440" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-22" edge="1" parent="1" source="V86J1LAfYMHxzr4K80kt-3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;curved=0;" target="V86J1LAfYMHxzr4K80kt-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="456" />
+              <mxPoint x="220" y="520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-23" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;curved=0;" target="V86J1LAfYMHxzr4K80kt-8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="470" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Авторизованный&lt;div&gt;&amp;nbsp;пользователь&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="130" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="UC-3&amp;nbsp;&lt;div&gt;Просмотр страницы музыканта&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="250" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="UC-5.2&lt;br&gt;Обработка платежа" vertex="1">
+          <mxGeometry height="80" width="120" x="540" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="k3sMwNDHUyxwv5BzACeu-2" edge="1" parent="1" source="V86J1LAfYMHxzr4K80kt-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;dashed=1;endArrow=classic;endFill=1;startArrow=none;startFill=0;" target="V86J1LAfYMHxzr4K80kt-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;UC-9&lt;/div&gt;&lt;div&gt;Добавление музыкалньной записи в плейлист&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="250" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="UC-6&lt;br&gt;Просмотр приобретенных записей и лицензий" vertex="1">
+          <mxGeometry height="80" width="120" x="250" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="k3sMwNDHUyxwv5BzACeu-3" edge="1" parent="1" source="V86J1LAfYMHxzr4K80kt-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;dashed=1;startArrow=none;startFill=0;endArrow=classic;endFill=1;" target="V86J1LAfYMHxzr4K80kt-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="680" />
+              <mxPoint x="440" y="90" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="UC-7&lt;br&gt;Подписка на музыканта" vertex="1">
+          <mxGeometry height="80" width="120" x="250" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="UC -5.1&lt;br&gt;Проверка дотсупности записи, цены и условий лицензии" vertex="1">
+          <mxGeometry height="90" width="130" x="540" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="UC-4&lt;br&gt;Пролушивание музыкальной записи полностью" vertex="1">
+          <mxGeometry height="80" width="120" x="250" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="UC-2&lt;br&gt;поиск и фильтрация музыкальных записей" vertex="1">
+          <mxGeometry height="80" width="120" x="250" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="k3sMwNDHUyxwv5BzACeu-4" edge="1" parent="1" source="V86J1LAfYMHxzr4K80kt-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;dashed=1;" target="V86J1LAfYMHxzr4K80kt-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k3sMwNDHUyxwv5BzACeu-5" edge="1" parent="1" source="V86J1LAfYMHxzr4K80kt-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;curved=0;" target="V86J1LAfYMHxzr4K80kt-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;UC-5&lt;/div&gt;&lt;div&gt;покупка лицензии на музыкальную запись&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="250" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="UC-8&lt;br&gt;Управление плейлистами" vertex="1">
+          <mxGeometry height="80" width="120" x="250" y="775" as="geometry" />
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-29" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;endFill=0;" target="V86J1LAfYMHxzr4K80kt-13" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2221" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="800" />
+            </Array>
+            <mxPoint x="170" y="560" as="sourcePoint" />
+            <mxPoint x="170" y="810" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="V86J1LAfYMHxzr4K80kt-30" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;endFill=0;" target="V86J1LAfYMHxzr4K80kt-12" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2585" as="geometry">
+            <Array as="points">
+              <mxPoint x="150" y="850" />
+            </Array>
+            <mxPoint x="150" y="560" as="sourcePoint" />
+            <mxPoint x="150" y="870" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k3sMwNDHUyxwv5BzACeu-6" parent="1" style="text;whiteSpace=wrap;html=1;" value="&amp;nbsp;[авторизованный пользователь нажимает кнопку «Подписаться»]" vertex="1">
+          <mxGeometry height="60" width="100" x="440" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="k3sMwNDHUyxwv5BzACeu-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="450" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="k3sMwNDHUyxwv5BzACeu-9" parent="1" style="text;whiteSpace=wrap;html=1;" value="[авторизованный пользователь нажимает «Добавить в плейлист»]" vertex="1">
+          <mxGeometry height="70" width="140" x="250" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="k3sMwNDHUyxwv5BzACeu-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="380" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="k3sMwNDHUyxwv5BzACeu-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="380" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="y_sLVWh4OvijgoAn5Myz-1" parent="1" style="text;whiteSpace=wrap;html=1;" value="«extend»" vertex="1">
+          <mxGeometry height="20" width="50" x="330" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="8RRZiAwcsDZW95Ky8kv0-2" parent="1" style="text;whiteSpace=wrap;html=1;" value="(отображение страницы музыканта)" vertex="1">
+          <mxGeometry height="40" width="210" x="440" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="8RRZiAwcsDZW95Ky8kv0-3" parent="1" style="text;whiteSpace=wrap;html=1;" value="(воспроизведение музыкальной записи)" vertex="1">
+          <mxGeometry height="30" width="220" x="170" y="290" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="MYWhNdAxQpRQYe-dsJTM" name="Страница-2">
+    <mxGraphModel dx="1525" dy="2457" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-13" edge="1" parent="1" style="edgeStyle=entityRelationEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" x="0.0018" as="geometry">
+            <mxPoint x="225" y="130" as="sourcePoint" />
+            <mxPoint x="355" y="-110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-14" edge="1" parent="1" style="edgeStyle=entityRelationEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0.1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="s1-W9h3qhG8NakDKN8lp-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="146" as="sourcePoint" />
+            <mxPoint x="355" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-15" edge="1" parent="1" style="edgeStyle=entityRelationEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="s1-W9h3qhG8NakDKN8lp-8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="160" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-18" edge="1" parent="1" source="-nuswf7NrWrtrL_2Ng8y-1" style="edgeStyle=entityRelationEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;" target="s1-W9h3qhG8NakDKN8lp-6">
+          <mxGeometry relative="1" x="-0.066" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-19" edge="1" parent="1" style="edgeStyle=entityRelationEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="s1-W9h3qhG8NakDKN8lp-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="230" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="74nx_j75djERbV_lV7ml-1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;" target="s1-W9h3qhG8NakDKN8lp-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="470" />
+              <mxPoint x="650" y="470" />
+            </Array>
+            <mxPoint x="210" y="230" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-nuswf7NrWrtrL_2Ng8y-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Музыкант" vertex="1">
+          <mxGeometry height="60" width="30" x="210" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-20" edge="1" parent="1" style="edgeStyle=entityRelationEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;" target="s1-W9h3qhG8NakDKN8lp-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="530" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-nuswf7NrWrtrL_2Ng8y-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Администратор" vertex="1">
+          <mxGeometry height="60" width="30" x="210" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;«CRUD»&lt;/div&gt;&lt;div&gt;UC-11&lt;/div&gt;&lt;div&gt;Управление каталогом музыкальных записей&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="135" x="347.5" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;UC-14&lt;/div&gt;&lt;div&gt;Настройка стоимости и условий лицензии&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="590" y="-30" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;UC-16&lt;/div&gt;&lt;div&gt;Просмотр статистики продаж&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="354" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;UC-17&lt;/div&gt;&lt;div&gt;Проверка музыкальной записи и приятие решения&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="120" x="354" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;UC-18&lt;/div&gt;&lt;div&gt;Проверка аудиофайла&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="590" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="UC-13&lt;br&gt;Редактирование музыкальной записи" vertex="1">
+          <mxGeometry height="80" width="120" x="354" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;«CRUD»&lt;/div&gt;&lt;div&gt;UC-10&lt;br&gt;Управление профилемм музыканта&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="355" y="-140" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-21" edge="1" parent="1" source="s1-W9h3qhG8NakDKN8lp-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;dashed=1;" target="s1-W9h3qhG8NakDKN8lp-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-24" edge="1" parent="1" source="s1-W9h3qhG8NakDKN8lp-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="s1-W9h3qhG8NakDKN8lp-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-25" edge="1" parent="1" source="s1-W9h3qhG8NakDKN8lp-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;endArrow=none;endFill=0;startArrow=classic;startFill=1;" target="s1-W9h3qhG8NakDKN8lp-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;UC-12&lt;/div&gt;&lt;div&gt;Добавление новой музыкальной записи&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="355" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;UC-15&lt;/div&gt;&lt;div&gt;Отправка записи на модерацию&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="590" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-27" parent="1" style="text;whiteSpace=wrap;html=1;" value="«include»" vertex="1">
+          <mxGeometry height="20" width="50" x="460" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-28" parent="1" style="text;whiteSpace=wrap;html=1;" value="«include»" vertex="1">
+          <mxGeometry height="20" width="50" x="508" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-32" parent="1" style="text;whiteSpace=wrap;html=1;" value="«extend»" vertex="1">
+          <mxGeometry height="20" width="50" x="460" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="s1-W9h3qhG8NakDKN8lp-34" parent="1" style="text;whiteSpace=wrap;html=1;" value="[музыкант заполнил обязательные данные и выбрал отправку на модерацию]&lt;div&gt;(музыкальная запись сохранена как черновик)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="135" x="540" y="240" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="t4wWxiaMv_pu-HJAUV0a" name="Страница-3">
+    <mxGraphModel dx="920" dy="595" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="4hxtTrEI4O_SyyekcFzu-1" edge="1" parent="1" source="29X2mT3HerO2MXDWFE0W-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="zLXhPSxkbEkj22KKWL22-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4hxtTrEI4O_SyyekcFzu-2" edge="1" parent="1" source="29X2mT3HerO2MXDWFE0W-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="zLXhPSxkbEkj22KKWL22-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="29X2mT3HerO2MXDWFE0W-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;UC-5&lt;/div&gt;&lt;div&gt;покупка лицензии на музыкальную запись&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="50" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="zLXhPSxkbEkj22KKWL22-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="UC-5.2&lt;br&gt;Обработка платежа" vertex="1">
+          <mxGeometry height="80" width="120" x="315" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="5FFwcNxV0zeklUe0S0_u-1" edge="1" parent="1" source="zLXhPSxkbEkj22KKWL22-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="zLXhPSxkbEkj22KKWL22-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zLXhPSxkbEkj22KKWL22-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;br&gt;&lt;div&gt;UC -5.3&lt;br&gt;Повторить попытку оплаты&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="130" x="570" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="zLXhPSxkbEkj22KKWL22-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;br&gt;&lt;div&gt;UC-5.1&lt;br&gt;Проверка дотсупности записи, цены и условий лицензии&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="130" x="310" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="hmEH-lSUstSAsmOgSS1b-1" parent="1" style="text;whiteSpace=wrap;html=1;" value="«include»" vertex="1">
+          <mxGeometry height="20" width="50" x="180" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="hmEH-lSUstSAsmOgSS1b-2" parent="1" style="text;whiteSpace=wrap;html=1;" value="«include»" vertex="1">
+          <mxGeometry height="20" width="50" x="180" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="UjUsuc35fB40IcBjF-Kk-1" parent="1" style="text;whiteSpace=wrap;html=1;" value="«extend»" vertex="1">
+          <mxGeometry height="20" width="50" x="480" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="5FFwcNxV0zeklUe0S0_u-2" parent="1" style="text;whiteSpace=wrap;html=1;" value="[платёж отклонён, и покупатель выбирает повторную попытку оплаты]" vertex="1">
+          <mxGeometry height="30" width="215" x="535" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="5FFwcNxV0zeklUe0S0_u-3" parent="1" style="text;whiteSpace=wrap;html=1;" value="(получение результата обработки платежа)" vertex="1">
+          <mxGeometry height="20" width="270" x="530" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="mCarXB2MejtHitSu2yIn-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="UC-5.2A&lt;br&gt;Оплата банковской картой" vertex="1">
+          <mxGeometry height="80" width="120" x="220" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="mCarXB2MejtHitSu2yIn-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="UC-5.2B&lt;br&gt;Оплата через СБП" vertex="1">
+          <mxGeometry height="80" width="120" x="410" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="mCarXB2MejtHitSu2yIn-4" edge="1" parent="1" source="mCarXB2MejtHitSu2yIn-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0.308;entryY=1.008;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=block;endFill=0;" target="zLXhPSxkbEkj22KKWL22-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mCarXB2MejtHitSu2yIn-5" edge="1" parent="1" source="mCarXB2MejtHitSu2yIn-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=0.662;entryY=0.948;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=block;endFill=0;" target="zLXhPSxkbEkj22KKWL22-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mDmj2lhEDN8g14_7-9qs" name="Страница-4">
+    <mxGraphModel dx="732" dy="618" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="D6_JKaLSXfi20LFlI5N4-2" edge="1" parent="1" source="1Iy_XCqB2f4bTyAxuguW-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="D-qiNXzjd_7og3Bve33y-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D6_JKaLSXfi20LFlI5N4-3" edge="1" parent="1" source="1Iy_XCqB2f4bTyAxuguW-1" style="edgeStyle=entityRelationEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="nZZaMtnREj89mFDiDV3r-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1Iy_XCqB2f4bTyAxuguW-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;UC-12&lt;/div&gt;&lt;div&gt;Добавление новой музыкальной записи&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="60" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="D-qiNXzjd_7og3Bve33y-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;UC-18&lt;/div&gt;&lt;div&gt;Проверка аудиофайла&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="490" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="nZZaMtnREj89mFDiDV3r-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;UC-14&lt;/div&gt;&lt;div&gt;Настройка стоимости и условий лицензии&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="130" x="485" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="D6_JKaLSXfi20LFlI5N4-4" edge="1" parent="1" source="D6_JKaLSXfi20LFlI5N4-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="1Iy_XCqB2f4bTyAxuguW-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D6_JKaLSXfi20LFlI5N4-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div&gt;UC-15&lt;/div&gt;&lt;div&gt;Отправка записи на модерацию&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="200" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="y6ZmE9RJgN3WISNubBdG-1" parent="1" style="text;whiteSpace=wrap;html=1;" value="«extend»" vertex="1">
+          <mxGeometry height="20" width="50" x="140" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="x0N_wmUvknkovUM16XZj-1" parent="1" style="text;whiteSpace=wrap;html=1;" value="«include»" vertex="1">
+          <mxGeometry height="20" width="50" x="340" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="x0N_wmUvknkovUM16XZj-2" parent="1" style="text;whiteSpace=wrap;html=1;" value="«include»" vertex="1">
+          <mxGeometry height="20" width="50" x="400" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="FG0z3zkTPhWzTC2gC3my-1" parent="1" style="text;whiteSpace=wrap;html=1;" value="[музыкант заполнил обязательные данные и выбрал отправку на модерацию]&lt;div&gt;(музыкальная запись сохранена как черновик)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="135" x="65" y="435" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
